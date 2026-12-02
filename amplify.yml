@@ -3,12 +3,11 @@ frontend:
   phases:
     preBuild:
       commands:
-        - gem install bundler
-        - yarn install
+        - yarn install --frozen-lockfile
         - bundle install
     build:
       commands:
-        - bundle exec jekyll build
+        - JEKYLL_ENV=production bundle exec jekyll build
   artifacts:
     files:
         - '**/*'
