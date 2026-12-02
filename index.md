@@ -17,12 +17,6 @@ I occasionally angel invest in and advise new companies.
 
 ---
 
-This site is mirrored on IPFS/IPNS.
-
-The ENS name rph.eth directs to this site and can be accessed via a gateway, e.g. [rph.eth.limo](https://rph.eth.limo).
-
----
-
 ## Current Projects
 
 ## [Lightforest](https://lightforest.com)
